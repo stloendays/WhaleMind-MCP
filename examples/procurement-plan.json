@@ -1,0 +1,22 @@
+{
+  "requirement": {
+    "query": "water",
+    "family": "Coatings",
+    "application": "Non-confidential waterborne coating specification screening",
+    "region": "SG",
+    "currency": "SGD",
+    "quantity": 1000,
+    "quantityUnit": "kg",
+    "deliveryTerms": "DAP",
+    "taxBasis": "excluded",
+    "priority": "balanced",
+    "constraints": [
+      {
+        "key": "solids",
+        "unit": "%",
+        "min": 50
+      }
+    ]
+  },
+  "limit": 10
+}
